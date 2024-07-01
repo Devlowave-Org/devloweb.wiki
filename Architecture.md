@@ -28,7 +28,12 @@
 - On le gère directement dans le backend en python
 - Meilleur Flexibilitée
 - Controle des données qui sortent
+- Optimization du stockage
 
 ### Désavantages
 - Ressources serveur :up: 
 - Gestion des domaines plus complexe
+
+### Conclusion
+- On va partir pour un stockage dans le dossier /template unique, par asso
+- Le fichier JSON et le static se feront à part.
